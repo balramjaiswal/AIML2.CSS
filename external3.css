@@ -1,0 +1,20 @@
+.outer{
+    box-sizing: content-box;
+    text-align: center;
+    border: 10px solid black;
+    padding: 10px;
+    margin: auto;
+    border : 1px solid black;
+
+
+}
+.inner {
+    box-sizing: content-box;
+    text-align: center;
+    border: 10px solid blue;
+    padding: 10px;
+    margin: auto;
+height : 15px
+width: 600 PX
+line-height 
+}
