@@ -1,0 +1,36 @@
+.container{
+
+    box-sizing:border-box;
+    height: 400px;
+    width : 800px;
+    margin: auto;
+    padding: 10px;
+    border: 1px solid black;
+
+}
+.inner{
+    display: inline-block;
+    height: 250px;
+    width: 150px;
+    padding: 5px;
+    margin: auto;
+    border: 1px  solid black:
+    text-align: center;
+
+
+}
+
+.inner1{
+   background-color: yellow;
+
+}
+.inner2{
+    background-color:blue;
+
+}
+ 
+
+.inner3{
+    background-color: red;
+
+}
